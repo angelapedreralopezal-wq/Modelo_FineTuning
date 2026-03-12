@@ -1,0 +1,8 @@
+pandas
+numpy
+transformers
+datasets
+evaluate
+tqdm
+scikit-learn
+
